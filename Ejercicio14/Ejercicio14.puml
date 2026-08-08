@@ -1,0 +1,12 @@
+@startuml
+
+actor Usuario
+participant Sistema
+participant Estudiante
+
+Usuario -> Sistema : Consultar estudiante
+Sistema -> Estudiante : Buscar información
+Estudiante --> Sistema : Datos encontrados
+Sistema --> Usuario : Mostrar información
+
+@enduml

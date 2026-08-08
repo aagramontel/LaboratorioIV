@@ -1,0 +1,20 @@
+@startuml
+
+class Persona {
+    - nombre : String
+    - edad : int
+}
+
+class Estudiante {
+    - carnet : String
+}
+
+class Curso {
+    - codigo : String
+    - nombreCurso : String
+}
+
+Persona <-- Estudiante
+Estudiante --> Curso
+
+@enduml
